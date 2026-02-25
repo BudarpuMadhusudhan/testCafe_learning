@@ -1,0 +1,37 @@
+{
+  "scripts": {
+    "launchUrlRun": "testcafe chrome test/LaunchUrl.js",
+    "maximizeRun": "testcafe chrome test/maximize.js",
+    "deleteCookiesRun": "testcafe chrome test/deleteCookies.js",
+    "demoRun": "testcafe chrome test/demoRun.js",
+    "mutipleWindowRun": "testcafe chrome test/mutipleWindow --disable-native-automation",
+    "locatorRun": "testcafe chrome test/locators.js --skip-js-errors",
+    "dropdownPrintRun": "testcafe chrome test/dropdownPrint.js --skip-js-errors",
+    "checkDisbledVisibleClearRun": "testcafe chrome test/checkDisbledVisibleClear.js --skip-js-errors",
+    "logoDisplayed": "testcafe chrome test/logoDisplayed.js --skip-js-errors",
+    "checkDimensionRun": "testcafe chrome test/checkDimension.js",
+    "printPriceMobilesRun": "testcafe chrome test/printPriceMobiles.js",
+    "refreshGoBackForwardRun": "testcafe chrome test/refreshGoBackForward.js",
+    "printAllLinksRun": "testcafe chrome test/printAllLinks.js",
+    "suggestionRun": "testcafe chrome test/suggestion.js",
+    "listBoxRun": "testcafe chrome test/listBox.js",
+    "checkBoxRun": "testcafe chrome --page-request-timeout 60000 test/checkBox.js",
+    "popupRun": "testcafe chrome test/alertPopup.js",
+    "fileUploadpopupRun": "testcafe chrome test/fileupload.js",
+    "downloadpopupRun": "testcafe chrome test/downloadpopup.js --download-dir downloads --disable-native-automation",
+    "scrollRun": "testcafe chrome test/scroll.js",
+    "screenshotRun": "testcafe chrome test/screenshot.js --screenshots-on-fails",
+    "keyBoardActionsRun":"testcafe chrome test/keyboardactions.js",
+    "childWindowHandles":"testcafe chrome test/childwindowpopup.js --disable-native-automation",
+    "mouseHover":"testcafe chrome test/mouseHover.js --disable-native-automation",
+    "dragAndDrop":"testcafe chrome test/dragAndDrop.js --disable-native-automation",
+    "frame":"testcafe chrome test/frame.js --disable-native-automation"
+  },
+  "dependencies": {
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "@types/minimatch": "^6.0.0",
+    "testcafe": "^3.7.4"
+  }
+}
